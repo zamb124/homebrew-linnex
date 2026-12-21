@@ -7,6 +7,11 @@ cask "linnex-desktop" do
   desc "Desktop client for Linnex"
   homepage "https://linnex.io/products/linnex-agent"
 
+  livecheck do
+    url :url
+    regex(/^desktop-v(\d+(?:\.\d+)+)$/i)
+  end
+
   auto_updates true
   depends_on macos: :monterey
 
